@@ -31,3 +31,5 @@ Management (FR): `/gestion/login`, `/gestion`, `/gestion/{agenda,caisse,clients,
 
 ## Ordre des barbers (spec 013)
 Toutes les listes de personnel en gestion suivent `staff.sort` (ordre de la feuille Comptabilité : Arnold, Bilal, Guyston, Martins, Medy). La caisse ne propose comme barber que les membres `bookable`, sans présélection.
+
+Barre de gestion : nom du compte + rôle, le rôle est omis s’il est identique au nom (spec 013).

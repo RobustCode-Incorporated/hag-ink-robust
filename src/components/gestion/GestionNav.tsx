@@ -9,6 +9,8 @@ export default function GestionNav({ items, userName, role }: { items: NavItem[]
   const pathname = usePathname();
   const [open, setOpen] = useState(false);
   const isActive = (href: string) => (href === '/gestion' ? pathname === href : pathname.startsWith(href));
+  // Accounts named after their role ("Direction", "Manager") show the label once.
+  const who = userName.trim().toLowerCase() === role.trim().toLowerCase() ? userName : <>{userName}<br />{role}</>;
 
   return (
     <header className="no-print sticky top-0 z-40 bg-black text-white">
@@ -28,9 +30,9 @@ export default function GestionNav({ items, userName, role }: { items: NavItem[]
         </nav>
         <div className="hidden items-center gap-3 lg:flex">
           {items.some((i) => i.href === '/gestion/moi') ? (
-            <Link href="/gestion/moi" title="Mon espace" className={`text-right text-[10px] uppercase leading-tight hover:text-white ${isActive('/gestion/moi') ? 'text-white' : 'text-rem-grey'}`}>{userName}<br />{role}</Link>
+            <Link href="/gestion/moi" title="Mon espace" className={`text-right text-[10px] uppercase leading-tight hover:text-white ${isActive('/gestion/moi') ? 'text-white' : 'text-rem-grey'}`}>{who}</Link>
           ) : (
-            <span className="text-right text-[10px] uppercase leading-tight text-rem-grey">{userName}<br />{role}</span>
+            <span className="text-right text-[10px] uppercase leading-tight text-rem-grey">{who}</span>
           )}
           <form action="/api/auth/logout" method="post">
             <button className="rounded-full border border-[#333] px-4 py-1.5 text-[10px] uppercase tracking-wider hover:bg-white hover:text-black">Déconnexion</button>
