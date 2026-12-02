@@ -34,7 +34,7 @@ export default async function Dashboard({ searchParams }: { searchParams: Promis
     query<{ staff_id: string; name: string; revenue: number; count: number }>(
       `SELECT st.id AS staff_id, st.display_name AS name, COALESCE(sum(s.amount_cents),0)::int AS revenue, count(s.id)::int AS count
          FROM staff st JOIN sales s ON s.staff_id = st.id AND s.voided_at IS NULL AND s.kind='SERVICE' AND s.created_at >= $1 AND s.created_at < $2
-        GROUP BY st.id ORDER BY revenue DESC`, range),
+        GROUP BY st.id ORDER BY st.sort, st.display_name`, range),
     query<{ day: string; revenue: number }>(
       `SELECT to_char(created_at AT TIME ZONE '${SALON.timezone}', 'YYYY-MM-DD') AS day, sum(amount_cents)::int AS revenue
          FROM sales WHERE voided_at IS NULL AND created_at >= $1 AND created_at < $2 GROUP BY 1 ORDER BY 1`,
@@ -48,7 +48,7 @@ export default async function Dashboard({ searchParams }: { searchParams: Promis
               count(*) FILTER (WHERE status='NO_SHOW')::int AS noshow, count(*) FILTER (WHERE status='CANCELLED')::int AS cancelled
          FROM appointments WHERE starts_at >= $1 AND starts_at < $2`, range),
     query<{ id: string; display_name: string; pay_type: 'COMMISSION' | 'FIXED'; commission_rate: string; fixed_salary_cents: number }>(
-      `SELECT id, display_name, pay_type, commission_rate, fixed_salary_cents FROM staff WHERE active`),
+      `SELECT id, display_name, pay_type, commission_rate, fixed_salary_cents FROM staff WHERE active ORDER BY sort, display_name`),
     query<{ starts_at: Date; first_name: string; service: string; staff: string; status: string }>(
       `SELECT a.starts_at, c.first_name, sv.name_fr AS service, st.display_name AS staff, a.status
          FROM appointments a JOIN clients c ON c.id=a.client_id JOIN services sv ON sv.id=a.service_id JOIN staff st ON st.id=a.staff_id
