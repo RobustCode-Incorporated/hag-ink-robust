@@ -28,3 +28,6 @@ Primitives: `src/components/gestion/ui.tsx` (PageHeader, Stat, Card, Table, Badg
 ## Routes
 Public: `/`, `/reserver`, `/rdv/[token]` × `fr` (unprefixed) / `es` / `nl` / `en`.
 Management (FR): `/gestion/login`, `/gestion`, `/gestion/{agenda,caisse,clients,equipe,salaires,depenses,produits,prestations,reglages,moi}`.
+
+## Ordre des barbers (spec 013)
+Toutes les listes de personnel en gestion suivent `staff.sort` (ordre de la feuille Comptabilité : Arnold, Bilal, Guyston, Martins, Medy). La caisse ne propose comme barber que les membres `bookable`, sans présélection.

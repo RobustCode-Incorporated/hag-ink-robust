@@ -28,8 +28,8 @@ export default async function CaissePage({ searchParams }: { searchParams: Promi
         WHERE a.status='BOOKED' AND ((a.starts_at >= $1::timestamptz - interval '2 days' AND a.starts_at < $2) OR a.id = $3::uuid) ORDER BY a.starts_at`,
       [...range, /^[0-9a-f-]{36}$/i.test(sp.appointment ?? '') ? sp.appointment : null]),
     // The manager only credits barbers (not Direction / Manager).
-    query<{ id: string; display_name: string }>(
-      `SELECT id, display_name FROM staff WHERE active ${user.role === 'MANAGER' ? "AND role = 'BARBER'" : ''} ORDER BY sort, display_name`),
+    query<{ id: string; display_name: string; bookable: boolean }>(
+      `SELECT id, display_name, bookable FROM staff WHERE active ${user.role === 'MANAGER' ? "AND role = 'BARBER'" : ''} ORDER BY sort, display_name`),
     query<{ id: string; name_fr: string; price_cents: number }>('SELECT id, name_fr, price_cents FROM services WHERE active ORDER BY sort'),
     query<{ id: string; name: string; price_cents: number; stock_qty: number }>('SELECT id, name, price_cents, stock_qty FROM products WHERE active ORDER BY name'),
     query<{ id: string; created_at: Date; kind: string; label: string; staff: string; amount_cents: number; tip_cents: number; payment_method: string; quantity: number; voided_at: Date | null }>(
@@ -93,7 +93,7 @@ export default async function CaissePage({ searchParams }: { searchParams: Promi
           <form action={recordSaleAction} className="space-y-3">
             <input type="hidden" name="kind" value="SERVICE" />
             <Field label="Prestation"><select name="serviceId" required className={input}>{services.map((s) => <option key={s.id} value={s.id}>{s.name_fr} · {euros(s.price_cents)}</option>)}</select></Field>
-            <Field label="Barber"><select name="staffId" required className={input}>{staff.map((s) => <option key={s.id} value={s.id}>{s.display_name}</option>)}</select></Field>
+            <Field label="Barber"><select name="staffId" required defaultValue="" className={input}><option value="" disabled>— Choisir le barber —</option>{staff.filter((s) => s.bookable).map((s) => <option key={s.id} value={s.id}>{s.display_name}</option>)}</select></Field>
             <div className="grid grid-cols-2 gap-3">
               <Field label={`Montant (${SALON.currencySymbol})`}><input name="amount" inputMode="decimal" placeholder="prix catalogue" className={input} /></Field>
               <Field label={`Pourboire (${SALON.currencySymbol})`}><input name="tip" inputMode="decimal" placeholder="0" className={input} /></Field>
