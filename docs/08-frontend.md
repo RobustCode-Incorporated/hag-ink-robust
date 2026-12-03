@@ -39,3 +39,7 @@ Barre de gestion : nom du compte + rôle, le rôle est omis s’il est identique
 - Each public page sets `alternates: localeAlternates(locale, path)` (own canonical + hreflang + x-default).
 - Home renders one JSON-LD `@graph` (WebSite + BarberShop/TattooParlor) from config + DB services and hours.
 - `SALON.noIndex = true` blocks every crawler and empties the sitemap: staging copies only.
+
+## Legal pages and cookie consent (spec 015)
+- `/mentions-legales`, `/confidentialite`, `/cookies`, `/conditions` → `src/components/site/LegalPage.tsx`; text in `messages/legal/<locale>.json` (merged in `src/i18n/request.ts`), values from `SALON.legal` via `src/lib/legal.ts`.
+- `CookieConsent` (in the locale layout) shows the banner and mounts Vercel Analytics only when `hi_consent=v1.all`. `LegalLinks` = footer links + "Manage cookies".

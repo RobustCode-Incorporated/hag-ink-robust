@@ -20,8 +20,8 @@ export const SALON = {
   } satisfies Localized,
   address: { street: '2 Avenue Colonel Lukusa', postalCode: '', city: 'Kinshasa (Gombe)', country: 'CD', countryName: 'DR Congo', landmark: 'Rond-point Forescom' },
   areaServed: 'Kinshasa',
-  geo: null as { lat: number; lng: number } | null, // to confirm with the owner (no invented coordinates)
-  mapsUrl: 'https://maps.google.com/?q=Hag+%26+Ink+2+Av+Lukusa+Kinshasa',
+  geo: { lat: -4.301526, lng: 15.307704 } as { lat: number; lng: number } | null, // Google Maps pin, given by the owner side 2026-12-03
+  mapsUrl: 'https://maps.google.com/?cid=17141076563053623351', // the Google Business Profile itself (CID 0xede156511895b837)
   phone: '+243841938211' as string | null,
   instagram: 'https://www.instagram.com/hag_ink_barber_243/',
   tiktok: 'https://www.tiktok.com/@hagink2',
@@ -43,6 +43,28 @@ export const SALON = {
    * - tombola: /gestion/tombola (spec 009) and tickets given with a paid pack.
    */
   features: { memberships: false, tombola: false },
+  /**
+   * Legal pages (spec 015). ROBUST CODE SARL runs the platform and is the data controller (owner decision 2026-12-03).
+   * null = not yet provided: the field is simply not shown on /mentions-legales (never invented).
+   */
+  legal: {
+    operator: {
+      name: 'ROBUST CODE SARL',
+      form: 'SARL (OHADA)',
+      rccm: null as string | null,
+      idNat: null as string | null,
+      taxId: null as string | null,
+      address: null as string | null,
+      director: null as string | null,
+      email: 'privacy@robust-code.com',
+      website: 'https://robust-code.com',
+    },
+    updatedAt: '2026-12-03',
+    hosts: [
+      { name: 'Vercel Inc.', role: 'hosting', detail: '440 N Barranca Ave #4133, Covina, CA 91723, USA — vercel.com', region: 'Frankfurt (DE)' },
+      { name: 'Neon, Inc.', role: 'database', detail: 'neon.com — Amazon Web Services', region: 'Frankfurt (DE)' },
+    ],
+  },
   /** Booking rules */
   booking: {
     slotStepMin: 15,

@@ -1,0 +1,106 @@
+{
+  "Legal": {
+    "updated": "Last updated: {updated}",
+    "frPrevails": "This English version is provided for information; the French version prevails.",
+    "nav": { "mentions": "Legal notice", "privacy": "Privacy", "cookies": "Cookies", "terms": "Terms", "manageCookies": "Manage cookies", "back": "Back to the site" },
+    "fields": { "name": "Company", "form": "Legal form", "rccm": "RCCM (trade register)", "idNat": "National ID", "taxId": "Tax number", "address": "Registered office", "director": "Publication manager", "email": "Contact", "website": "Website" },
+    "hostRoles": { "hosting": "Website hosting", "database": "Database", "region": "Servers" },
+    "docs": {
+      "mentions": {
+        "title": "Legal notice",
+        "description": "Publisher, operator and hosting providers of the {salon} booking website.",
+        "sections": [
+          { "h": "Publisher and platform operator", "facts": "operator", "p": ["The website {siteUrl} and its booking and management software (Robust Enterprise Management) are published, operated and maintained by **{operator}**, which is responsible for the platform and the data it processes."] },
+          { "h": "The salon", "p": ["**{salon}** — barber shop and tattoo studio, {salonAddress}, Democratic Republic of the Congo.", "Phone: [{salonPhone}](tel:{salonPhone})"] },
+          { "h": "Hosting", "facts": "hosts", "p": [] },
+          { "h": "Intellectual property", "p": ["The name, logo, photos and content of {salon} belong to {salon}. The software, structure and design of the platform belong to {operator}. Any reproduction without written permission is prohibited."] },
+          { "h": "Liability", "p": ["We take care that the information (prices, opening hours, availability) is accurate, but it may change; if in doubt, the salon's information prevails. Links to third-party sites (Instagram, TikTok, Snapchat, Google Maps) are the responsibility of their publishers."] },
+          { "h": "Contact and governing law", "p": ["For any question about the website or your data: [{email}](mailto:{email}).", "The website is governed by the law of the Democratic Republic of the Congo."] }
+        ]
+      },
+      "privacy": {
+        "title": "Privacy policy",
+        "description": "What data the {salon} website collects, why, for how long, and your rights.",
+        "sections": [
+          { "h": "Who is responsible for your data?", "p": ["The data controller is **{operator}**, which operates and manages the booking and management platform of the {salon} salon ({salonAddress}). The salon uses this data to serve you.", "Contact about your data: [{email}](mailto:{email})."] },
+          { "h": "Legal framework", "p": ["We apply Ordinance-Law No. 23/010 of 13 March 2023 on the Digital Code of the Democratic Republic of the Congo. We also follow the principles of the European Union's General Data Protection Regulation (GDPR) for all visitors."] },
+          { "h": "The data we collect", "p": [
+            "- **Booking**: first name, last name (optional), phone, e-mail (optional), service, barber, date and time, notes, promo code if any, website language.",
+            "- **Visit to the salon**: services provided, amount and payment method, for the till and the accounts.",
+            "- **Ambassador programme**: name, phone, e-mail, Instagram/TikTok accounts, audience, motivation, then visits and bookings linked to your link or code.",
+            "- **Security**: a non-reversible fingerprint of the IP address to limit form abuse, and the hosting provider's technical logs.",
+            "- **Audience measurement**: only if you accept, anonymous cookieless visit statistics (pages viewed, country, device type).",
+            "We collect no card payment data on this website: payment is made at the salon."
+          ] },
+          { "h": "Why, and on what basis", "p": [
+            "- Managing your appointment (booking, reminder, change, cancellation): your request and the consent you give when booking.",
+            "- Keeping the salon's till and accounts: legal and accounting obligations.",
+            "- Running the ambassador programme: your consent when applying.",
+            "- Protecting the website against abuse and fraud: legitimate interest.",
+            "- Measuring the audience to improve the website: your consent (cookie banner).",
+            "No advertising, no sale of data, no marketing messages without your explicit consent."
+          ] },
+          { "h": "Who has access", "p": [
+            "- The {salon} team: management, and each barber for their own appointments.",
+            "- The {operator} team, for operation, support and maintenance.",
+            "- Our technical providers, only to run the website: Vercel Inc. (hosting) and Neon, Inc. (database), with servers in Frankfurt (Germany).",
+            "- Authorities, only where the law requires it.",
+            "Vercel and Neon are US companies: the data is stored in the European Union and protected by their contractual data protection commitments."
+          ] },
+          { "h": "How long", "p": [
+            "- Client record and appointments: 3 years after your last appointment.",
+            "- Sales and accounting records: 10 years (OHADA accounting obligations).",
+            "- Ambassador application not accepted: 12 months; ambassador: during the programme, then 3 years.",
+            "- Anti-abuse fingerprints: a few hours; technical logs: 30 days at most.",
+            "- Your cookie choice: 6 months."
+          ] },
+          { "h": "Security", "p": ["Encrypted connection (HTTPS), role-based access, hashed passwords, random personal appointment links, regular backups. If a data breach put you at risk, we would inform you and the competent authority."] },
+          { "h": "Your rights", "p": [
+            "At any time you can ask to access, correct or delete your data, to restrict or object to its processing, to receive it in a portable format, and withdraw your consent.",
+            "Write to [{email}](mailto:{email}) giving the phone number used for booking. We reply within 30 days at most. Some accounting data must however be kept for the legal period.",
+            "You may also contact the Data Protection Authority of the Democratic Republic of the Congo. If you live in the European Union, you may contact the data protection authority of your country."
+          ] },
+          { "h": "Children", "p": ["Appointments for a child (child haircut) are booked by a parent or guardian, who gives their own contact details."] },
+          { "h": "Cookies and changes", "p": ["Cookies are explained on the [Cookies](/cookies) page. We may update this policy; the date at the top of the page shows the latest version."] }
+        ]
+      },
+      "cookies": {
+        "title": "Cookie policy",
+        "description": "The cookies used on the {salon} website and how to manage your choice.",
+        "sections": [
+          { "h": "What a cookie is", "p": ["A cookie is a small file stored by your browser. We only use the website's own cookies: no advertising cookies, no social network cookies, no cross-site tracking."] },
+          { "h": "Necessary cookies (always on)", "p": [
+            "- **NEXT_LOCALE**: remembers the language you chose. Duration: the session.",
+            "- **hi_consent**: remembers your cookie choice. Duration: 6 months.",
+            "- **lbs_session**: salon staff sign-in to the management area (staff only). Duration: 12 hours.",
+            "- **hi_amb**: ambassador sign-in to their portal (ambassadors only). Duration: 30 days.",
+            "The website cannot work properly without them; they do not require your consent."
+          ] },
+          { "h": "Audience measurement (with your consent)", "p": ["**Vercel Web Analytics** counts visits anonymously and without setting any cookie (pages viewed, country, device type, no personal identifier). It only runs if you click \"Accept\"."] },
+          { "h": "Managing your choice", "p": ["You can change your mind at any time with the \"Manage cookies\" link at the bottom of every page. You can also delete cookies in your browser settings.", "Questions: [{email}](mailto:{email}). See also the [privacy policy](/confidentialite)."] }
+        ]
+      },
+      "terms": {
+        "title": "Booking and website terms",
+        "description": "The rules for booking online at {salon}.",
+        "sections": [
+          { "h": "Purpose", "p": ["These terms govern the use of the website and the online booking of {salon} services. The platform is operated by {operator}. Booking means you accept these terms."] },
+          { "h": "Booking", "p": ["Online booking is free. You choose a service, a barber, a date and a time; the slot is confirmed on screen and a personal link lets you find, change or cancel your appointment. Please give a correct phone number: the salon may contact you about the appointment."] },
+          { "h": "Prices and payment", "p": ["Prices are shown in {currency}. Some services (hairstyles, locks depending on size) are priced at the salon, and tattoos are on quote. Payment is made at the salon, after the service."] },
+          { "h": "Cancellation and lateness", "p": ["You can cancel online up to {cancelHours} hours before the appointment with your personal link; after that, call the salon on [{salonPhone}](tel:{salonPhone}). Please arrive on time: a long delay may force the salon to shift or postpone the service."] },
+          { "h": "Promo codes and ambassadors", "p": ["A promo code is applied at the salon, under its conditions (validity, number of uses). It cannot be combined or exchanged for cash unless stated otherwise."] },
+          { "h": "Website availability", "p": ["We do our best to keep the website available at all times, without being able to guarantee it (maintenance, provider outage). If there is a problem, you can always book by phone."] },
+          { "h": "Personal data", "p": ["Your data is processed by {operator} under the [privacy policy](/confidentialite)."] },
+          { "h": "Governing law", "p": ["These terms are governed by the law of the Democratic Republic of the Congo. In case of dispute we first seek an amicable solution; failing that, the courts of Kinshasa/Gombe have jurisdiction."] }
+        ]
+      }
+    }
+  },
+  "Consent": {
+    "title": "Cookies",
+    "body": "This website uses cookies needed to work and, if you accept, anonymous cookieless audience measurement.",
+    "more": "Learn more",
+    "accept": "Accept",
+    "refuse": "Refuse"
+  }
+}

@@ -1,0 +1,106 @@
+{
+  "Legal": {
+    "updated": "Laatst bijgewerkt: {updated}",
+    "frPrevails": "Deze Nederlandse versie is informatief; de Franse versie heeft voorrang.",
+    "nav": { "mentions": "Juridische informatie", "privacy": "Privacy", "cookies": "Cookies", "terms": "Voorwaarden", "manageCookies": "Cookies beheren", "back": "Terug naar de site" },
+    "fields": { "name": "Bedrijfsnaam", "form": "Rechtsvorm", "rccm": "RCCM (handelsregister)", "idNat": "Nationale identificatie", "taxId": "Belastingnummer", "address": "Maatschappelijke zetel", "director": "Verantwoordelijke uitgever", "email": "Contact", "website": "Website" },
+    "hostRoles": { "hosting": "Hosting van de site", "database": "Database", "region": "Servers" },
+    "docs": {
+      "mentions": {
+        "title": "Juridische informatie",
+        "description": "Uitgever, exploitant en hostingproviders van de boekingssite van {salon}.",
+        "sections": [
+          { "h": "Uitgever en exploitant van het platform", "facts": "operator", "p": ["De website {siteUrl} en de boekings- en beheersoftware (Robust Enterprise Management) worden uitgegeven, geëxploiteerd en onderhouden door **{operator}**, die verantwoordelijk is voor het platform en de gegevens die het verwerkt."] },
+          { "h": "Het salon", "p": ["**{salon}** — barbershop en tattoostudio, {salonAddress}, Democratische Republiek Congo.", "Telefoon: [{salonPhone}](tel:{salonPhone})"] },
+          { "h": "Hosting", "facts": "hosts", "p": [] },
+          { "h": "Intellectuele eigendom", "p": ["De naam, het logo, de foto's en de inhoud van {salon} behoren toe aan {salon}. De software, de structuur en het ontwerp van het platform behoren toe aan {operator}. Elke reproductie zonder schriftelijke toestemming is verboden."] },
+          { "h": "Aansprakelijkheid", "p": ["We zorgen voor juiste informatie (prijzen, openingsuren, beschikbaarheid), maar die kan veranderen; bij twijfel geldt de informatie van het salon. Links naar sites van derden (Instagram, TikTok, Snapchat, Google Maps) vallen onder de verantwoordelijkheid van hun uitgevers."] },
+          { "h": "Contact en toepasselijk recht", "p": ["Voor vragen over de site of uw gegevens: [{email}](mailto:{email}).", "Op de site is het recht van de Democratische Republiek Congo van toepassing."] }
+        ]
+      },
+      "privacy": {
+        "title": "Privacybeleid",
+        "description": "Welke gegevens de site van {salon} verzamelt, waarom, hoe lang, en uw rechten.",
+        "sections": [
+          { "h": "Wie is verantwoordelijk voor uw gegevens?", "p": ["De verwerkingsverantwoordelijke is **{operator}**, die het boekings- en beheerplatform van het salon {salon} ({salonAddress}) exploiteert en beheert. Het salon gebruikt deze gegevens om u te ontvangen.", "Contact over uw gegevens: [{email}](mailto:{email})."] },
+          { "h": "Wettelijk kader", "p": ["We passen de ordonnantie-wet nr. 23/010 van 13 maart 2023 houdende de Digitale Code van de Democratische Republiek Congo toe. We volgen ook de principes van de Algemene Verordening Gegevensbescherming (AVG) van de Europese Unie voor alle bezoekers."] },
+          { "h": "De gegevens die we verzamelen", "p": [
+            "- **Boeking**: voornaam, achternaam (optioneel), telefoon, e-mail (optioneel), behandeling, barber, datum en uur, opmerkingen, eventuele promocode, taal van de site.",
+            "- **Bezoek aan het salon**: uitgevoerde behandelingen, bedrag en betaalwijze, voor de kassa en de boekhouding.",
+            "- **Ambassadeursprogramma**: naam, telefoon, e-mail, Instagram/TikTok-accounts, publiek, motivatie, daarna bezoeken en boekingen via uw link of code.",
+            "- **Beveiliging**: een niet-omkeerbare vingerafdruk van het IP-adres om misbruik van formulieren te beperken, en de technische logs van de hostingprovider.",
+            "- **Bezoekersmeting**: alleen als u dat aanvaardt, anonieme bezoekstatistieken zonder cookies (bekeken pagina's, land, type toestel).",
+            "We verzamelen op deze site geen kaartbetalingsgegevens: u betaalt in het salon."
+          ] },
+          { "h": "Waarom en op welke grondslag", "p": [
+            "- Uw afspraak beheren (boeking, herinnering, wijziging, annulering): uw aanvraag en de toestemming die u geeft bij het boeken.",
+            "- De kassa en boekhouding van het salon bijhouden: wettelijke en boekhoudkundige verplichtingen.",
+            "- Het ambassadeursprogramma beheren: uw toestemming bij uw kandidatuur.",
+            "- De site beschermen tegen misbruik en fraude: gerechtvaardigd belang.",
+            "- Het bezoek meten om de site te verbeteren: uw toestemming (cookiebanner).",
+            "Geen reclame, geen verkoop van gegevens, geen marketingberichten zonder uw uitdrukkelijke toestemming."
+          ] },
+          { "h": "Wie heeft toegang", "p": [
+            "- Het team van {salon}: de directie, en elke barber voor zijn of haar eigen afspraken.",
+            "- Het team van {operator}, voor exploitatie, ondersteuning en onderhoud.",
+            "- Onze technische leveranciers, alleen om de site te laten werken: Vercel Inc. (hosting) en Neon, Inc. (database), met servers in Frankfurt (Duitsland).",
+            "- De autoriteiten, alleen als de wet dat vereist.",
+            "Vercel en Neon zijn Amerikaanse bedrijven: de gegevens worden opgeslagen in de Europese Unie en beschermd door hun contractuele verbintenissen inzake gegevensbescherming."
+          ] },
+          { "h": "Hoe lang", "p": [
+            "- Klantfiche en afspraken: 3 jaar na uw laatste afspraak.",
+            "- Verkopen en boekhoudstukken: 10 jaar (OHADA-boekhoudverplichtingen).",
+            "- Niet weerhouden ambassadeurskandidatuur: 12 maanden; ambassadeur: tijdens het programma en daarna 3 jaar.",
+            "- Anti-misbruikvingerafdrukken: enkele uren; technische logs: hoogstens 30 dagen.",
+            "- Uw cookiekeuze: 6 maanden."
+          ] },
+          { "h": "Beveiliging", "p": ["Versleutelde verbinding (HTTPS), toegang per rol, versleutelde wachtwoorden, willekeurige persoonlijke afspraaklinks, regelmatige back-ups. Als een datalek een risico voor u inhoudt, brengen we u en de bevoegde autoriteit op de hoogte."] },
+          { "h": "Uw rechten", "p": [
+            "U kunt op elk moment inzage, verbetering of verwijdering van uw gegevens vragen, de verwerking laten beperken of er bezwaar tegen maken, uw gegevens overdraagbaar ontvangen en uw toestemming intrekken.",
+            "Schrijf naar [{email}](mailto:{email}) met het telefoonnummer dat u gebruikte om te boeken. We antwoorden binnen maximaal 30 dagen. Sommige boekhoudgegevens moeten wel gedurende de wettelijke termijn bewaard blijven.",
+            "U kunt ook terecht bij de Gegevensbeschermingsautoriteit van de Democratische Republiek Congo. Woont u in de Europese Unie, dan kunt u terecht bij de gegevensbeschermingsautoriteit van uw land."
+          ] },
+          { "h": "Minderjarigen", "p": ["Afspraken voor een kind (kinderknipbeurt) worden geboekt door een ouder of voogd, die zijn of haar eigen contactgegevens opgeeft."] },
+          { "h": "Cookies en wijzigingen", "p": ["Cookies worden uitgelegd op de pagina [Cookies](/cookies). We kunnen dit beleid bijwerken; de datum bovenaan de pagina toont de laatste versie."] }
+        ]
+      },
+      "cookies": {
+        "title": "Cookiebeleid",
+        "description": "De cookies op de site van {salon} en hoe u uw keuze beheert.",
+        "sections": [
+          { "h": "Wat een cookie is", "p": ["Een cookie is een klein bestand dat uw browser bewaart. We gebruiken alleen eigen cookies van de site: geen advertentiecookies, geen cookies van sociale netwerken, geen tracking over sites heen."] },
+          { "h": "Noodzakelijke cookies (altijd actief)", "p": [
+            "- **NEXT_LOCALE**: onthoudt de gekozen taal. Duur: de sessie.",
+            "- **hi_consent**: onthoudt uw cookiekeuze. Duur: 6 maanden.",
+            "- **lbs_session**: aanmelding van het salonteam in de beheeromgeving (alleen personeel). Duur: 12 uur.",
+            "- **hi_amb**: aanmelding van een ambassadeur op het portaal (alleen ambassadeurs). Duur: 30 dagen.",
+            "Zonder deze cookies werkt de site niet goed; ze vereisen geen toestemming."
+          ] },
+          { "h": "Bezoekersmeting (met uw toestemming)", "p": ["**Vercel Web Analytics** telt bezoeken anoniem en zonder cookies te plaatsen (bekeken pagina's, land, type toestel, zonder persoonlijke identificatie). Het werkt alleen als u op „Aanvaarden” klikt."] },
+          { "h": "Uw keuze beheren", "p": ["U kunt op elk moment van mening veranderen via de link „Cookies beheren” onderaan elke pagina. U kunt cookies ook verwijderen in de instellingen van uw browser.", "Vragen: [{email}](mailto:{email}). Zie ook het [privacybeleid](/confidentialite)."] }
+        ]
+      },
+      "terms": {
+        "title": "Boekings- en gebruiksvoorwaarden",
+        "description": "De regels voor online boeken bij {salon}.",
+        "sections": [
+          { "h": "Onderwerp", "p": ["Deze voorwaarden regelen het gebruik van de site en het online boeken van behandelingen bij {salon}. Het platform wordt geëxploiteerd door {operator}. Wie boekt, aanvaardt deze voorwaarden."] },
+          { "h": "Boeking", "p": ["Online boeken is gratis. U kiest een behandeling, een barber, een datum en een uur; het tijdslot wordt op het scherm bevestigd en met een persoonlijke link kunt u uw afspraak terugvinden, wijzigen of annuleren. Geef een correct telefoonnummer op: het salon kan u contacteren over de afspraak."] },
+          { "h": "Prijzen en betaling", "p": ["De prijzen worden getoond in {currency}. Sommige behandelingen (kapsels, locks volgens grootte) krijgen hun prijs in het salon, en tattoos gebeuren op offerte. U betaalt in het salon, na de behandeling."] },
+          { "h": "Annulering en vertraging", "p": ["U kunt online annuleren tot {cancelHours} uur voor de afspraak via uw persoonlijke link; daarna verwittigt u het salon telefonisch op [{salonPhone}](tel:{salonPhone}). Kom op tijd: bij een grote vertraging kan het salon de behandeling moeten verschuiven of uitstellen."] },
+          { "h": "Promocodes en ambassadeurs", "p": ["Een promocode wordt in het salon toegepast, volgens de voorwaarden ervan (geldigheid, aantal keer). Ze is niet cumuleerbaar en niet inwisselbaar voor geld, tenzij anders vermeld."] },
+          { "h": "Beschikbaarheid van de site", "p": ["We doen ons best om de site altijd bereikbaar te houden, zonder dat te kunnen garanderen (onderhoud, storing bij een leverancier). Bij een probleem kunt u altijd telefonisch boeken."] },
+          { "h": "Persoonsgegevens", "p": ["Uw gegevens worden verwerkt door {operator} volgens het [privacybeleid](/confidentialite)."] },
+          { "h": "Toepasselijk recht", "p": ["Op deze voorwaarden is het recht van de Democratische Republiek Congo van toepassing. Bij een geschil zoeken we eerst een minnelijke oplossing; lukt dat niet, dan zijn de rechtbanken van Kinshasa/Gombe bevoegd."] }
+        ]
+      }
+    }
+  },
+  "Consent": {
+    "title": "Cookies",
+    "body": "Deze site gebruikt cookies die nodig zijn om te werken en, als u dat aanvaardt, een anonieme bezoekersmeting zonder cookies.",
+    "more": "Meer weten",
+    "accept": "Aanvaarden",
+    "refuse": "Weigeren"
+  }
+}
