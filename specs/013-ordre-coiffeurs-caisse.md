@@ -18,3 +18,7 @@ plus proposés comme barber ; encaisser sans choisir de barber est bloqué par l
 Release notes (2026-12-02): deux notes ajoutées dans `src/config/release-notes.ts` (ordre de la caisse ;
 reprise des recettes de la coupure fin novembre + dépenses juillet–novembre depuis la feuille) pour la
 scène « Nouveautés » des rapports JOHN.
+
+Barre de navigation (2026-12-02) : quand le nom du compte est identique au libellé de son rôle
+(comptes « Direction » et « Manager »), la barre l'affiche une seule fois au lieu de « Direction / Direction ».
+Acceptance : connecté en Direction ou Manager, le nom n'apparaît qu'une fois ; un barber voit toujours son nom + « Barber ».
