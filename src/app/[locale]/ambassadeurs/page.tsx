@@ -3,12 +3,14 @@ import { hasLocale } from 'next-intl';
 import { getTranslations, setRequestLocale } from 'next-intl/server';
 import SiteNav from '@/components/site/SiteNav';
 import { routing } from '@/i18n/routing';
+import { localeAlternates } from '@/lib/seo';
 import ApplyForm from './ApplyForm';
 
 export async function generateMetadata({ params }: { params: Promise<{ locale: string }> }) {
   const { locale } = await params;
   const t = await getTranslations({ locale, namespace: 'Ambassadors' });
-  return { title: t('title') };
+  const m = await getTranslations({ locale, namespace: 'Metadata' });
+  return { title: t('title'), description: m('description'), alternates: localeAlternates(locale, '/ambassadeurs') };
 }
 
 // Public UGC / ambassador application (spec 010, phase 1).

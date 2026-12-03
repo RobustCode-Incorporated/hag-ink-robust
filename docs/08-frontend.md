@@ -33,3 +33,9 @@ Management (FR): `/gestion/login`, `/gestion`, `/gestion/{agenda,caisse,clients,
 Toutes les listes de personnel en gestion suivent `staff.sort` (ordre de la feuille Comptabilité : Arnold, Bilal, Guyston, Martins, Medy). La caisse ne propose comme barber que les membres `bookable`, sans présélection.
 
 Barre de gestion : nom du compte + rôle, le rôle est omis s’il est identique au nom (spec 013).
+
+## SEO / GEO (spec 014)
+- `src/app/robots.ts`, `sitemap.ts`, `llms.txt/route.ts` built from `src/domain/seo.ts` (pure) + `src/lib/seo.ts` (config adapter).
+- Each public page sets `alternates: localeAlternates(locale, path)` (own canonical + hreflang + x-default).
+- Home renders one JSON-LD `@graph` (WebSite + BarberShop/TattooParlor) from config + DB services and hours.
+- `SALON.noIndex = true` blocks every crawler and empties the sitemap: staging copies only.

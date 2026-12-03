@@ -6,6 +6,7 @@ import { getTranslations, setRequestLocale } from 'next-intl/server';
 import { notFound } from 'next/navigation';
 import { routing } from '@/i18n/routing';
 import { SALON, SITE_URL } from '@/config/salon';
+import { localeAlternates } from '@/lib/seo';
 import '../globals.css';
 
 const anton = Anton({ weight: '400', subsets: ['latin'], variable: '--font-anton' });
@@ -17,6 +18,8 @@ export function generateStaticParams() {
 
 export const viewport: Viewport = { themeColor: '#050505' };
 
+const OG_LOCALE: Record<string, string> = { fr: 'fr_FR', en: 'en_US', es: 'es_ES', nl: 'nl_BE' };
+
 export async function generateMetadata({ params }: { params: Promise<{ locale: string }> }): Promise<Metadata> {
   const { locale } = await params;
   const t = await getTranslations({ locale, namespace: 'Metadata' });
@@ -24,11 +27,21 @@ export async function generateMetadata({ params }: { params: Promise<{ locale: s
     metadataBase: new URL(SITE_URL),
     title: { default: t('title'), template: `%s — ${t('title')}` },
     description: t('description'),
-    alternates: {
-      canonical: locale === 'fr' ? '/' : `/${locale}`,
-      languages: Object.fromEntries(routing.locales.map((l) => [l, l === 'fr' ? '/' : `/${l}`])),
+    alternates: localeAlternates(locale, ''),
+    applicationName: SALON.name,
+    category: 'Barber shop & tattoo studio',
+    formatDetection: { telephone: true, address: true },
+    robots: SALON.noIndex
+      ? { index: false, follow: false }
+      : { index: true, follow: true, googleBot: { index: true, follow: true, 'max-image-preview': 'large', 'max-snippet': -1, 'max-video-preview': -1 } },
+    openGraph: {
+      siteName: SALON.name,
+      locale: OG_LOCALE[locale] ?? 'fr_FR',
+      alternateLocale: routing.locales.filter((l) => l !== locale).map((l) => OG_LOCALE[l]),
+      type: 'website',
+      url: locale === 'fr' ? '/' : `/${locale}`,
+      images: [{ url: '/salon/fauteuil-plafond.jpg', alt: t('title') }],
     },
-    openGraph: { siteName: SALON.name, locale, type: 'website', images: ['/salon/fauteuil-plafond.jpg'] },
   };
 }
 
