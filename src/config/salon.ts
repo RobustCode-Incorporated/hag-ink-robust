@@ -86,4 +86,5 @@ export const SALON = {
   seedProducts: [] as Array<{ name: string; sku: string; priceCents: number; purchaseCents: number; stock: number }>,
 } as const;
 
-export const SITE_URL = (process.env.NEXT_PUBLIC_SITE_URL ?? 'http://localhost:3000').replace(/\/$/, '');
+const VERCEL_PROD = process.env.VERCEL_PROJECT_PRODUCTION_URL; // e.g. www.hag-ink.com, set by Vercel on every build
+export const SITE_URL = (process.env.NEXT_PUBLIC_SITE_URL ?? (VERCEL_PROD ? `https://${VERCEL_PROD}` : 'http://localhost:3000')).replace(/\/$/, '');
