@@ -4,6 +4,7 @@ import { useLocale, useTranslations } from 'next-intl';
 import { FormEvent, useEffect, useMemo, useState } from 'react';
 import { Link, useRouter } from '@/i18n/navigation';
 import SiteNav from '@/components/site/SiteNav';
+import { SALON } from '@/config/salon';
 import { priceLabel } from '@/lib/format';
 
 type Service = { id: string; name: string; durationMin: number; priceCents: number; allowedDays: number[] | null };
@@ -220,7 +221,10 @@ export default function BookingClient(props: {
                 <input tabIndex={-1} autoComplete="off" className="hidden" aria-hidden value={form.website} onChange={(e) => setForm({ ...form, website: e.target.value })} />
                 <label className="flex items-start gap-3 text-sm text-neutral-300">
                   <input type="checkbox" className="mt-1 accent-[#ffb21e]" checked={form.consent} onChange={(e) => setForm({ ...form, consent: e.target.checked })} />
-                  {t('consent')}
+                  {t.rich('consent', {
+                    operator: SALON.legal.operator.name,
+                    link: (c) => <Link href="/confidentialite" target="_blank" className="underline underline-offset-2 hover:text-white">{c}</Link>,
+                  })}
                 </label>
                 <div className="rounded-sm border border-white/10 bg-white/5 p-4 text-sm">
                   <p className="mb-1 text-xs uppercase tracking-[0.25em] text-neutral-400">{t('summary')}</p>

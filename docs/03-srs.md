@@ -30,7 +30,7 @@
 | NFR-01 Performance | Public pages server-rendered; home revalidated every 5 min; video ≤ 11 MB, keyframe every 6 frames for smooth scrubbing |
 | NFR-02 Availability | Vercel + Neon managed; no local infrastructure |
 | NFR-03 Security | see 09-security.md (JWT httpOnly cookies, bcrypt, rate limits, CSP, role checks in every action) |
-| NFR-04 Privacy | GDPR: explicit consent at booking, minimal data, no marketing by default, private manage tokens, `noindex` on private pages |
+| NFR-04 Privacy | GDPR: explicit consent at booking, minimal data, no marketing by default, private manage tokens, `noindex` on private pages; controller = ROBUST CODE SARL; legal pages + cookie consent, analytics only after consent (spec 015) |
 | NFR-05 Correctness | money in cents; DST-safe time conversions; DB constraints for overlaps and stock ≥ requested |
 | NFR-06 Accessibility | `prefers-reduced-motion` → static poster instead of video; labelled inputs; contrast on dark UI |
 | NFR-07 Maintainability | pure domain functions with unit tests; one tenant file; specs before code |

@@ -1,5 +1,7 @@
 'use client';
 import { useState } from 'react';
+import { SALON } from '@/config/salon';
+import { Link } from '@/i18n/navigation';
 import { useTranslations } from 'next-intl';
 
 const inputCls = 'w-full border border-white/15 bg-black/60 px-4 py-3 text-white outline-none placeholder:text-neutral-500 focus:border-white';
@@ -39,7 +41,10 @@ export default function ApplyForm() {
       <input tabIndex={-1} autoComplete="off" className="hidden" aria-hidden value={f.website} onChange={set('website')} />
       <label className="flex items-start gap-3 text-sm text-neutral-300">
         <input type="checkbox" className="mt-1 accent-[#ffb21e]" checked={f.consent} onChange={(e) => setF({ ...f, consent: e.target.checked })} />
-        {t('consent')}
+        {t.rich('consent', {
+                    operator: SALON.legal.operator.name,
+                    link: (c) => <Link href="/confidentialite" target="_blank" className="underline underline-offset-2 hover:text-white">{c}</Link>,
+                  })}
       </label>
       {error && <p role="alert" className="text-sm text-red-400">{error}</p>}
       <button disabled={state === 'sending'} className="w-full bg-graffiti px-6 py-4 font-bold uppercase tracking-wider text-black disabled:opacity-50">

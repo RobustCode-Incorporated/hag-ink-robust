@@ -43,6 +43,28 @@ export const SALON = {
    * - tombola: /gestion/tombola (spec 009) and tickets given with a paid pack.
    */
   features: { memberships: false, tombola: false },
+  /**
+   * Legal pages (spec 015). ROBUST CODE SARL runs the platform and is the data controller (owner decision 2026-12-03).
+   * null = not yet provided: the field is simply not shown on /mentions-legales (never invented).
+   */
+  legal: {
+    operator: {
+      name: 'ROBUST CODE SARL',
+      form: 'SARL (OHADA)',
+      rccm: null as string | null,
+      idNat: null as string | null,
+      taxId: null as string | null,
+      address: null as string | null,
+      director: null as string | null,
+      email: 'privacy@robust-code.com',
+      website: 'https://robust-code.com',
+    },
+    updatedAt: '2026-12-03',
+    hosts: [
+      { name: 'Vercel Inc.', role: 'hosting', detail: '440 N Barranca Ave #4133, Covina, CA 91723, USA — vercel.com', region: 'Frankfurt (DE)' },
+      { name: 'Neon, Inc.', role: 'database', detail: 'neon.com — Amazon Web Services', region: 'Frankfurt (DE)' },
+    ],
+  },
   /** Booking rules */
   booking: {
     slotStepMin: 15,

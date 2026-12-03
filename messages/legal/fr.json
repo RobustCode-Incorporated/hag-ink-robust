@@ -1,0 +1,106 @@
+{
+  "Legal": {
+    "updated": "Dernière mise à jour : {updated}",
+    "frPrevails": "",
+    "nav": { "mentions": "Mentions légales", "privacy": "Confidentialité", "cookies": "Cookies", "terms": "Conditions", "manageCookies": "Gérer les cookies", "back": "Retour au site" },
+    "fields": { "name": "Dénomination", "form": "Forme", "rccm": "RCCM", "idNat": "Identification nationale", "taxId": "N° impôt", "address": "Siège social", "director": "Responsable de la publication", "email": "Contact", "website": "Site" },
+    "hostRoles": { "hosting": "Hébergement du site", "database": "Base de données", "region": "Serveurs" },
+    "docs": {
+      "mentions": {
+        "title": "Mentions légales",
+        "description": "Éditeur, exploitant et hébergeurs du site de réservation {salon}.",
+        "sections": [
+          { "h": "Éditeur et exploitant de la plateforme", "facts": "operator", "p": ["Le site {siteUrl} et son logiciel de réservation et de gestion (Robust Enterprise Management) sont édités, exploités et maintenus par **{operator}**, qui est responsable de la plateforme et des données qu'elle traite."] },
+          { "h": "Établissement", "p": ["**{salon}** — barbier et studio de tatouage, {salonAddress}, République démocratique du Congo.", "Téléphone : [{salonPhone}](tel:{salonPhone})"] },
+          { "h": "Hébergement", "facts": "hosts", "p": [] },
+          { "h": "Propriété intellectuelle", "p": ["Le nom, le logo, les photos et les contenus de {salon} appartiennent à {salon}. Le logiciel, la structure et le design de la plateforme appartiennent à {operator}. Toute reproduction sans autorisation écrite est interdite."] },
+          { "h": "Responsabilité", "p": ["Nous veillons à l'exactitude des informations (prix, horaires, disponibilités) mais elles peuvent évoluer ; en cas de doute, le salon fait foi. Les liens vers des sites tiers (Instagram, TikTok, Snapchat, Google Maps) relèvent de la responsabilité de leurs éditeurs."] },
+          { "h": "Contact et droit applicable", "p": ["Pour toute question sur le site ou vos données : [{email}](mailto:{email}).", "Le site est soumis au droit de la République démocratique du Congo."] }
+        ]
+      },
+      "privacy": {
+        "title": "Politique de confidentialité",
+        "description": "Quelles données le site {salon} collecte, pourquoi, combien de temps, et vos droits.",
+        "sections": [
+          { "h": "Qui est responsable de vos données ?", "p": ["Le responsable du traitement est **{operator}**, qui exploite et gère la plateforme de réservation et de gestion du salon {salon} ({salonAddress}). Le salon utilise ces données pour vous recevoir.", "Contact pour vos données : [{email}](mailto:{email})."] },
+          { "h": "Le cadre légal", "p": ["Nous appliquons l'ordonnance-loi n° 23/010 du 13 mars 2023 portant Code du numérique de la République démocratique du Congo. Nous nous alignons aussi sur les principes du Règlement général sur la protection des données (RGPD) de l'Union européenne pour tous les visiteurs."] },
+          { "h": "Les données que nous collectons", "p": [
+            "- **Réservation** : prénom, nom (facultatif), téléphone, e-mail (facultatif), prestation, barber, date et heure, remarques, code promo éventuel, langue du site.",
+            "- **Passage au salon** : prestations réalisées, montant et moyen de paiement, pour la caisse et la comptabilité.",
+            "- **Programme ambassadeurs** : nom, téléphone, e-mail, comptes Instagram/TikTok, audience, motivation, puis visites et réservations liées à votre lien ou code.",
+            "- **Sécurité** : une empreinte non réversible de l'adresse IP pour limiter les abus des formulaires, et les journaux techniques de l'hébergeur.",
+            "- **Mesure d'audience** : uniquement si vous l'acceptez, des statistiques de visite anonymes et sans cookie (pages vues, pays, type d'appareil).",
+            "Nous ne collectons aucune donnée de paiement par carte sur ce site : le paiement se fait au salon."
+          ] },
+          { "h": "Pourquoi et sur quelle base", "p": [
+            "- Gérer votre rendez-vous (réservation, rappel, modification, annulation) : votre demande et votre consentement donné au moment de réserver.",
+            "- Tenir la caisse et la comptabilité du salon : obligations légales et comptables.",
+            "- Gérer le programme ambassadeurs : votre consentement lors de la candidature.",
+            "- Protéger le site contre les abus et la fraude : intérêt légitime.",
+            "- Mesurer l'audience pour améliorer le site : votre consentement (bannière cookies).",
+            "Aucune publicité, aucune revente de données, aucun message marketing sans votre accord explicite."
+          ] },
+          { "h": "Qui y a accès", "p": [
+            "- L'équipe de {salon} : la direction, et chaque barber pour ses propres rendez-vous.",
+            "- L'équipe de {operator}, pour l'exploitation, le support et la maintenance.",
+            "- Nos prestataires techniques, uniquement pour faire fonctionner le site : Vercel Inc. (hébergement) et Neon, Inc. (base de données), avec des serveurs à Francfort (Allemagne).",
+            "- Les autorités, uniquement si la loi l'exige.",
+            "Vercel et Neon sont des sociétés américaines : les données sont stockées dans l'Union européenne et protégées par leurs engagements contractuels de protection des données."
+          ] },
+          { "h": "Combien de temps", "p": [
+            "- Fiche client et rendez-vous : 3 ans après votre dernier rendez-vous.",
+            "- Ventes et pièces comptables : 10 ans (obligations comptables OHADA).",
+            "- Candidature ambassadeur non retenue : 12 mois ; ambassadeur : pendant le programme puis 3 ans.",
+            "- Empreintes anti-abus : quelques heures ; journaux techniques : 30 jours au plus.",
+            "- Choix sur les cookies : 6 mois."
+          ] },
+          { "h": "Sécurité", "p": ["Connexion chiffrée (HTTPS), accès réservés par rôle, mots de passe chiffrés, liens de gestion de rendez-vous aléatoires et personnels, sauvegardes régulières. Si une violation de données présentait un risque pour vous, nous vous en informerions ainsi que l'autorité compétente."] },
+          { "h": "Vos droits", "p": [
+            "Vous pouvez à tout moment demander l'accès à vos données, leur rectification, leur effacement, la limitation ou l'opposition à leur traitement, leur portabilité, et retirer votre consentement.",
+            "Écrivez à [{email}](mailto:{email}) en indiquant le numéro de téléphone utilisé pour réserver. Nous répondons sous 30 jours au plus. Certaines données comptables doivent toutefois être conservées pendant la durée légale.",
+            "Vous pouvez aussi saisir l'Autorité de protection des données de la République démocratique du Congo. Si vous résidez dans l'Union européenne, vous pouvez saisir l'autorité de protection des données de votre pays."
+          ] },
+          { "h": "Mineurs", "p": ["Les rendez-vous pour un enfant (coupe enfant) sont pris par un parent ou un tuteur, qui fournit ses propres coordonnées."] },
+          { "h": "Cookies et modifications", "p": ["Les cookies sont expliqués sur la page [Cookies](/cookies). Nous pouvons mettre à jour cette politique ; la date en haut de la page indique la dernière version."] }
+        ]
+      },
+      "cookies": {
+        "title": "Politique cookies",
+        "description": "Les cookies utilisés sur le site {salon} et comment gérer votre choix.",
+        "sections": [
+          { "h": "Ce qu'est un cookie", "p": ["Un cookie est un petit fichier enregistré par votre navigateur. Nous n'utilisons que des cookies propres au site : aucun cookie publicitaire, aucun cookie de réseau social, aucun pistage d'un site à l'autre."] },
+          { "h": "Cookies nécessaires (toujours actifs)", "p": [
+            "- **NEXT_LOCALE** : mémorise la langue choisie. Durée : la session.",
+            "- **hi_consent** : mémorise votre choix sur les cookies. Durée : 6 mois.",
+            "- **lbs_session** : connexion de l'équipe du salon à l'espace de gestion (personnel uniquement). Durée : 12 heures.",
+            "- **hi_amb** : connexion d'un ambassadeur à son portail (ambassadeurs uniquement). Durée : 30 jours.",
+            "Sans eux le site ne peut pas fonctionner correctement ; ils ne nécessitent pas votre accord."
+          ] },
+          { "h": "Mesure d'audience (avec votre accord)", "p": ["**Vercel Web Analytics** compte les visites de façon anonyme et sans déposer de cookie (pages vues, pays, type d'appareil, sans identifiant personnel). Elle n'est activée que si vous cliquez sur « Accepter »."] },
+          { "h": "Gérer votre choix", "p": ["Vous pouvez changer d'avis à tout moment avec le lien « Gérer les cookies » en bas de chaque page. Vous pouvez aussi supprimer les cookies dans les réglages de votre navigateur.", "Questions : [{email}](mailto:{email}). Voir aussi la [politique de confidentialité](/confidentialite)."] }
+        ]
+      },
+      "terms": {
+        "title": "Conditions de réservation et d'utilisation",
+        "description": "Les règles de la réservation en ligne chez {salon}.",
+        "sections": [
+          { "h": "Objet", "p": ["Ces conditions encadrent l'utilisation du site et la réservation en ligne des prestations de {salon}. La plateforme est exploitée par {operator}. Réserver vaut acceptation de ces conditions."] },
+          { "h": "Réservation", "p": ["La réservation en ligne est gratuite. Vous choisissez une prestation, un barber, une date et une heure ; le créneau est confirmé à l'écran et un lien personnel vous permet de retrouver, modifier ou annuler votre rendez-vous. Merci de donner un numéro de téléphone exact : le salon peut vous contacter au sujet du rendez-vous."] },
+          { "h": "Prix et paiement", "p": ["Les prix affichés sont en {currency}. Certaines prestations (coiffure, locks selon la taille) ont un prix fixé au salon, et le tatouage se fait sur devis. Le paiement se fait au salon, après la prestation."] },
+          { "h": "Annulation et retard", "p": ["Vous pouvez annuler en ligne jusqu'à {cancelHours} h avant le rendez-vous avec votre lien personnel ; au-delà, prévenez le salon par téléphone au [{salonPhone}](tel:{salonPhone}). Merci d'arriver à l'heure : un retard important peut obliger le salon à décaler ou reporter la prestation."] },
+          { "h": "Codes promo et ambassadeurs", "p": ["Un code promo s'applique au salon, selon ses conditions (validité, nombre d'utilisations). Il n'est ni cumulable, ni échangeable contre de l'argent, sauf indication contraire."] },
+          { "h": "Disponibilité du site", "p": ["Nous faisons notre possible pour que le site soit accessible en permanence, sans pouvoir le garantir (maintenance, panne d'un prestataire). En cas de problème, vous pouvez toujours réserver par téléphone."] },
+          { "h": "Données personnelles", "p": ["Vos données sont traitées par {operator} selon la [politique de confidentialité](/confidentialite)."] },
+          { "h": "Droit applicable", "p": ["Ces conditions sont soumises au droit de la République démocratique du Congo. En cas de litige, nous cherchons d'abord une solution amiable ; à défaut, les tribunaux de Kinshasa/Gombe sont compétents."] }
+        ]
+      }
+    }
+  },
+  "Consent": {
+    "title": "Cookies",
+    "body": "Ce site utilise des cookies nécessaires à son fonctionnement et, si vous l'acceptez, une mesure d'audience anonyme et sans cookie.",
+    "more": "En savoir plus",
+    "accept": "Accepter",
+    "refuse": "Refuser"
+  }
+}

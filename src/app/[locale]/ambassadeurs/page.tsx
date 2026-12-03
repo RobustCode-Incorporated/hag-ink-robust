@@ -5,6 +5,7 @@ import SiteNav from '@/components/site/SiteNav';
 import { routing } from '@/i18n/routing';
 import { localeAlternates } from '@/lib/seo';
 import ApplyForm from './ApplyForm';
+import LegalLinks from '@/components/site/LegalLinks';
 
 export async function generateMetadata({ params }: { params: Promise<{ locale: string }> }) {
   const { locale } = await params;
@@ -38,6 +39,7 @@ export default async function AmbassadorsPage({ params }: { params: Promise<{ lo
         </div>
         <ApplyForm />
       </div>
+      <LegalLinks className="relative pb-10" />
     </main>
   );
 }

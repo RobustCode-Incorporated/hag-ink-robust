@@ -1,4 +1,3 @@
-import { Analytics } from '@vercel/analytics/next';
 import type { Metadata, Viewport } from 'next';
 import { Anton, Archivo } from 'next/font/google';
 import { NextIntlClientProvider, hasLocale } from 'next-intl';
@@ -7,6 +6,7 @@ import { notFound } from 'next/navigation';
 import { routing } from '@/i18n/routing';
 import { SALON, SITE_URL } from '@/config/salon';
 import { localeAlternates } from '@/lib/seo';
+import CookieConsent from '@/components/site/CookieConsent';
 import '../globals.css';
 
 const anton = Anton({ weight: '400', subsets: ['latin'], variable: '--font-anton' });
@@ -52,8 +52,10 @@ export default async function LocaleLayout({ children, params }: { children: Rea
   return (
     <html lang={locale} className={`${anton.variable} ${archivo.variable}`}>
       <body className="min-h-screen bg-ink font-[family-name:var(--font-body)] text-neutral-200">
-        <NextIntlClientProvider>{children}</NextIntlClientProvider>
-        <Analytics />
+        <NextIntlClientProvider>
+          {children}
+          <CookieConsent />
+        </NextIntlClientProvider>
       </body>
     </html>
   );

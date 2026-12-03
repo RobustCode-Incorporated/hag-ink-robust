@@ -9,6 +9,7 @@ import LogoReveal from '@/components/site/LogoReveal';
 import ScrollVideoBackground from '@/components/site/ScrollVideoBackground';
 import SiteNav from '@/components/site/SiteNav';
 import Packs from '@/components/site/Packs';
+import LegalLinks from '@/components/site/LegalLinks';
 import { SALON, type DayHours } from '@/config/salon';
 import { priceLabel } from '@/lib/format';
 
@@ -209,6 +210,7 @@ export default function HomeClient({ services, barbers, hours }: { services: Ser
               <span className="font-semibold tracking-widest">ROBUST CODE</span>
             </a>
           </div>
+          <LegalLinks className="mx-auto mt-6 max-w-5xl" />
         </footer>
       </div>
     </main>
