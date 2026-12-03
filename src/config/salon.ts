@@ -20,8 +20,8 @@ export const SALON = {
   } satisfies Localized,
   address: { street: '2 Avenue Colonel Lukusa', postalCode: '', city: 'Kinshasa (Gombe)', country: 'CD', countryName: 'DR Congo', landmark: 'Rond-point Forescom' },
   areaServed: 'Kinshasa',
-  geo: null as { lat: number; lng: number } | null, // to confirm with the owner (no invented coordinates)
-  mapsUrl: 'https://maps.google.com/?q=Hag+%26+Ink+2+Av+Lukusa+Kinshasa',
+  geo: { lat: -4.301526, lng: 15.307704 } as { lat: number; lng: number } | null, // Google Maps pin, given by the owner side 2026-12-03
+  mapsUrl: 'https://maps.google.com/?cid=17141076563053623351', // the Google Business Profile itself (CID 0xede156511895b837)
   phone: '+243841938211' as string | null,
   instagram: 'https://www.instagram.com/hag_ink_barber_243/',
   tiktok: 'https://www.tiktok.com/@hagink2',
