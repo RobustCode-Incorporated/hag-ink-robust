@@ -18,7 +18,8 @@ export const SALON = {
     nl: 'Premium barber & tattoo in Gombe, Kinshasa',
     en: 'Premium barber & tattoo in Gombe, Kinshasa',
   } satisfies Localized,
-  address: { street: '2 Avenue Colonel Lukusa', postalCode: '', city: 'Kinshasa (Gombe)', country: 'CD', landmark: 'Rond-point Forescom' },
+  address: { street: '2 Avenue Colonel Lukusa', postalCode: '', city: 'Kinshasa (Gombe)', country: 'CD', countryName: 'DR Congo', landmark: 'Rond-point Forescom' },
+  areaServed: 'Kinshasa',
   geo: null as { lat: number; lng: number } | null, // to confirm with the owner (no invented coordinates)
   mapsUrl: 'https://maps.google.com/?q=Hag+%26+Ink+2+Av+Lukusa+Kinshasa',
   phone: '+243841938211' as string | null,
@@ -26,14 +27,15 @@ export const SALON = {
   tiktok: 'https://www.tiktok.com/@hagink2',
   snapchat: 'https://snapchat.com/t/sEt19KQ5',
   planityUrl: null as string | null,
-  rating: { value: 4.7, count: 3, source: 'Google' } as { value: number; count: number; source: string } | null, // Google, 2026-11-02
+  rating: { value: 4.8, count: 4, source: 'Google' } as { value: number; count: number; source: string } | null, // Google, 2026-12-03
+  googleReviewUrl: 'https://g.page/r/CTe4lRhRVuHtEBI/review',
   timezone: 'Africa/Kinshasa',
   locale: 'fr-CD',
   currency: 'USD',
   currencySymbol: '$',
   phoneCountryCode: '243',
-  /** Migration in progress (spec 006): keep search engines out until cut-over. */
-  noIndex: true,
+  /** true = robots.txt blocks every crawler (staging copies only). Live site since the 14/11/2026 cut-over: false (spec 014). */
+  noIndex: false,
   /**
    * Modules kept in the code but switched off (owner decision 2026-11-14). Turn one on to show it again:
    * - memberships: "Packs" section on the public site + FlexPay checkout + /gestion/abonnements (spec 012).
@@ -84,4 +86,5 @@ export const SALON = {
   seedProducts: [] as Array<{ name: string; sku: string; priceCents: number; purchaseCents: number; stock: number }>,
 } as const;
 
-export const SITE_URL = (process.env.NEXT_PUBLIC_SITE_URL ?? 'http://localhost:3000').replace(/\/$/, '');
+const VERCEL_PROD = process.env.VERCEL_PROJECT_PRODUCTION_URL; // e.g. www.hag-ink.com, set by Vercel on every build
+export const SITE_URL = (process.env.NEXT_PUBLIC_SITE_URL ?? (VERCEL_PROD ? `https://${VERCEL_PROD}` : 'http://localhost:3000')).replace(/\/$/, '');

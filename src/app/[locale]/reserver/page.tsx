@@ -1,6 +1,7 @@
 import { hasLocale } from 'next-intl';
 import { notFound } from 'next/navigation';
 import { routing } from '@/i18n/routing';
+import { localeAlternates } from '@/lib/seo';
 import { getTranslations, setRequestLocale } from 'next-intl/server';
 import { listBookableBarbers, listServices, type Locale } from '@/lib/booking';
 import { getOpeningHours } from '@/lib/hours';
@@ -14,7 +15,8 @@ export const dynamic = 'force-dynamic';
 export async function generateMetadata({ params }: { params: Promise<{ locale: string }> }) {
   const { locale } = await params;
   const t = await getTranslations({ locale, namespace: 'Booking' });
-  return { title: t('title') };
+  const m = await getTranslations({ locale, namespace: 'Metadata' });
+  return { title: t('title'), description: m('description'), alternates: localeAlternates(locale, '/reserver') };
 }
 
 export default async function BookingPage({ params, searchParams }: {

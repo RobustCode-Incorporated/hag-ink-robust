@@ -9,7 +9,7 @@
 | Race conditions | DB exclusion constraint (no overlap), unique `sales.appointment_id`, conditional stock update |
 | Injection | parameterised SQL everywhere; UUID/regex validation of ids & dates |
 | XSS / clickjacking | React escaping; CSP (`default-src 'self'`, `frame-ancestors 'none'`), X-Frame-Options DENY, nosniff, Referrer-Policy, Permissions-Policy |
-| Data exposure | manage tokens = 144-bit random; calendar feed = HMAC token per barber; private pages `noindex`; robots blocks `/gestion`, `/api`, `/rdv` |
+| Data exposure | manage tokens = 144-bit random; calendar feed = HMAC token per barber; private pages `noindex`; robots blocks `/gestion`, `/api`, `/rdv`, `/experience`, `/ambassadeurs/portail` (spec 014); public pages open to search and AI crawlers |
 | Secrets | only in Vercel env / local `.env` (gitignored, vercelignored) |
 | Audit | `audit_log` for logins, cancellations, voids, staff/price/hours changes, expense decisions |
 
